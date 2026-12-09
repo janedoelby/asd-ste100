@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "asd-ste100",
+  "displayName": "ASD-STE100",
+  "version": "0.1.4",
+  "description": "글과 답변의 작성 및 수정에 ASD-STE100 작성 규칙을 항상 적용합니다.",
+  "author": {
+    "name": "janedoelby",
+    "url": "https://github.com/janedoelby"
+  },
+  "repository": "https://github.com/janedoelby/asd-ste100",
+  "keywords": ["asd-ste100", "ste100", "technical-writing", "writing"]
+}
