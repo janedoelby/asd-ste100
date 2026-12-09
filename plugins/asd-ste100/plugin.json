@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "asd-ste100",
+  "version": "0.1.4",
+  "description": "글과 답변의 작성 및 수정에 ASD-STE100 작성 규칙을 적용합니다.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ASD-STE100"
+      }
+    }
+  }
+}
